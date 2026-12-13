@@ -1,23 +1,48 @@
-# Bonjour, je suis Takwa 👋
+# Hi, I'm Takwa Kebaier 👋
 
-Étudiante en 3ᵉ année de licence **Business Information Systems** à l'ISGT (Tunisie).
-Je construis mes compétences en intelligence artificielle, data / BI et développement Java/JEE
+🎓 **Business Computing Student** at the Higher Institute of Management of Tunis (ISG Tunis).
 
-## 🎯 Ce que je recherche
-- Un stage / PFE en IA, Data ou BI
+💻 Interested in **Backend Development, Data Analytics, and Information Systems**.
 
-## 🛠️ Compétences
-- **Data & BI** : SQL, Power BI, Excel
-- **Programmation** : Python, Java/JEE
-- **IA** : bases du Machine Learning, IA générative
-- **Outils** : Git, GitHub, NetBeans, VS Code
+I enjoy building practical projects, exploring new technologies, and improving my technical skills through hands-on experience.
 
-## 🎓 Formation et certificats
-- Licence BIS, ISGT Tunisie (en cours)
-- Intro to AI and Gen AI, Udacity / Abdulla Al Ghurair Foundation (2026)
+## 🚀 Technologies & Tools
 
-## 🌍 Langues
-Arabe (langue maternelle) · Français (intermédiaire) · Anglais (intermédiaire)
+- **Programming:** Python, Java, SQL
+- **Backend:** Django, GraphQL, REST APIs
+- **Data Analytics:** Pandas, Plotly, Streamlit
+- **Databases:** PostgreSQL, MySQL
+- **Tools:** Git, GitHub
 
-## 📫 Me contacter
-[LinkedIn](https://www.linkedin.com/in/takwa-kebaier) · takwakebaier2010@gmail.com
+## 📌 Featured Projects
+
+### 1. Enterprise Graph API
+A GraphQL API for event and ticket management, developed with Django and Strawberry. Focuses on query optimization and reducing unnecessary database queries.
+
+🔗 [View Repository](https://github.com/takwakebaier2010-stack/enterprise-graph-api)
+
+### 2. Superstore Sales Dashboard
+An interactive sales analytics dashboard built with Python, Pandas, Plotly, and Streamlit to explore business performance and visualize key indicators.
+
+🔗 [View Repository](https://github.com/takwakebaier2010-stack/superstore-sales-dashboard)
+
+### 3. TuniChain Sovereign
+An academic team project exploring blockchain, AI, and sovereign digital systems.
+
+🔗 [View Repository](https://github.com/fatmabenhamouda/TuniChain-Sovereign)
+
+## 🎯 Currently
+
+- Strengthening my backend development skills.
+- Exploring data analytics and AI technologies.
+- Looking for an international end-of-studies internship opportunity starting in February 2027.
+
+## 📫 Connect With Me
+
+- **GitHub:** [takwakebaier2010-stack](https://github.com/takwakebaier2010-stack)
+- **LinkedIn:** www.linkedin.com/in/takwa-kebaier
+- **Email:** takwakebaier2010@gmail.com/takwakebaier@gmail.com
+
+---
+
+⭐ *Thanks for visiting my profile!*
