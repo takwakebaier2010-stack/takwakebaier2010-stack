@@ -2,7 +2,7 @@
 
 🎓 **Business Computing Student** at the Higher Institute of Management of Tunis (ISG Tunis).
 
-💻 Interested in **Backend Development, Data Analytics, and Information Systems**.
+💻 Interested in **Backend Development, Data Analytics, AI,  and Information Systems**.
 
 I enjoy building practical projects, exploring new technologies, and improving my technical skills through hands-on experience.
 
